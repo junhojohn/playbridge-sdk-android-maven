@@ -1,0 +1,118 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "kr.co.playbridge",
+    "module": "admob-adapter-sdk",
+    "version": "24.3.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.10.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "realReleaseVariantRealReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "admob-adapter-sdk-24.3.0.1.aar",
+          "url": "admob-adapter-sdk-24.3.0.1.aar",
+          "size": 9086,
+          "sha512": "17d66eb98f5976e3439aed0db23f55ad9c2ed2e0dd45f95b0991b18b888ad331911d222c80be9ac4f1622f40230de919aa3c7106214dcee541adba79fba205e7",
+          "sha256": "9f07135753f0adb8c6de744b66bf1847b7191e377362a394caf6e88f0778f837",
+          "sha1": "aa20a572da381a6373d4f6ab0cb7c04a535da377",
+          "md5": "4d49970b8132e613368bfee67e2ced8a"
+        }
+      ]
+    },
+    {
+      "name": "realReleaseVariantRealReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "kr.co.playbridge",
+          "module": "common-sdk",
+          "version": {
+            "requires": "0.0.13"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.13.1"
+          }
+        },
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat",
+          "version": {
+            "requires": "1.8.0"
+          }
+        },
+        {
+          "group": "com.google.android.material",
+          "module": "material",
+          "version": {
+            "requires": "1.14.0"
+          }
+        },
+        {
+          "group": "androidx.constraintlayout",
+          "module": "constraintlayout",
+          "version": {
+            "requires": "2.2.2"
+          }
+        },
+        {
+          "group": "com.google.android.gms",
+          "module": "play-services-ads",
+          "version": {
+            "requires": "24.3.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "admob-adapter-sdk-24.3.0.1.aar",
+          "url": "admob-adapter-sdk-24.3.0.1.aar",
+          "size": 9086,
+          "sha512": "17d66eb98f5976e3439aed0db23f55ad9c2ed2e0dd45f95b0991b18b888ad331911d222c80be9ac4f1622f40230de919aa3c7106214dcee541adba79fba205e7",
+          "sha256": "9f07135753f0adb8c6de744b66bf1847b7191e377362a394caf6e88f0778f837",
+          "sha1": "aa20a572da381a6373d4f6ab0cb7c04a535da377",
+          "md5": "4d49970b8132e613368bfee67e2ced8a"
+        }
+      ]
+    }
+  ]
+}
