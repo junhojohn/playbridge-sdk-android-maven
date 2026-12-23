@@ -1,0 +1,132 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "kr.co.playbridge",
+    "module": "common-sdk-uat",
+    "version": "0.0.12",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.10.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "uatDebugVariantUatDebugApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "common-sdk-uat-0.0.12.aar",
+          "url": "common-sdk-uat-0.0.12.aar",
+          "size": 66724,
+          "sha512": "2d0a867073728cea2e2dad7b8896a6f63fccef171c9fb7a5d42c67d8db3d5511ebfa0cd29aa659490c5d23326dfbdcaaa0d152cce060fb5048ca3708bd8a611b",
+          "sha256": "adca5e2e9de58cd00a21a8921cb6b5601a6d6f341d86d3f2455924dc9df71aff",
+          "sha1": "c1687a809fd4b67073824301873b95db84b256d1",
+          "md5": "b8ebe75f5df5e93b64eef996fbe79e1a"
+        }
+      ]
+    },
+    {
+      "name": "uatDebugVariantUatDebugRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.13.1"
+          }
+        },
+        {
+          "group": "androidx.activity",
+          "module": "activity",
+          "version": {
+            "requires": "1.9.3"
+          }
+        },
+        {
+          "group": "com.google.android.gms",
+          "module": "play-services-ads-identifier",
+          "version": {
+            "requires": "18.0.1"
+          }
+        },
+        {
+          "group": "com.google.android.gms",
+          "module": "play-services-appset",
+          "version": {
+            "requires": "16.0.2"
+          }
+        },
+        {
+          "group": "com.google.android.ump",
+          "module": "user-messaging-platform",
+          "version": {
+            "requires": "3.0.0"
+          }
+        },
+        {
+          "group": "androidx.preference",
+          "module": "preference",
+          "version": {
+            "requires": "1.2.1"
+          }
+        },
+        {
+          "group": "io.reactivex.rxjava3",
+          "module": "rxandroid",
+          "version": {
+            "requires": "3.0.0"
+          }
+        },
+        {
+          "group": "io.reactivex.rxjava3",
+          "module": "rxjava",
+          "version": {
+            "requires": "3.0.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "common-sdk-uat-0.0.12.aar",
+          "url": "common-sdk-uat-0.0.12.aar",
+          "size": 66724,
+          "sha512": "2d0a867073728cea2e2dad7b8896a6f63fccef171c9fb7a5d42c67d8db3d5511ebfa0cd29aa659490c5d23326dfbdcaaa0d152cce060fb5048ca3708bd8a611b",
+          "sha256": "adca5e2e9de58cd00a21a8921cb6b5601a6d6f341d86d3f2455924dc9df71aff",
+          "sha1": "c1687a809fd4b67073824301873b95db84b256d1",
+          "md5": "b8ebe75f5df5e93b64eef996fbe79e1a"
+        }
+      ]
+    }
+  ]
+}
